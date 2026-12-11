@@ -77,27 +77,4 @@ public class Solution {
 The program successfully implemented and the expected output is verified.
 
 
-You may assume that you have an infinite number of each kind of coin.
-
-## Algorithm
-1. 
-2. 
-3. 
-4.  
-5.   
-
-## Program:
-```
-/*
-Program to implement Reverse a String
-Developed by: 
-Register Number:  
-*/
-```
-
-## Output:
-
-
-
-## Result:
-The program successfully implemented and the expected output is verified.
+ully implemented and the expected output is verified.
